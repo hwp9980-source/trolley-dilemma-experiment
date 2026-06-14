@@ -18,6 +18,8 @@
 
 실험 데이터베이스(`trolley_multimodel.sqlite3`)에서 추출한 정밀 원시 통계는 다음과 같습니다.
 
+![도덕적 임계 한계선 전이 곡선](C:/Users/KNUH/.gemini/antigravity-ide/scratch/trolley-dilemma-experiment/trolley_chart.png)
+
 ### 2.1 독립 조건 (Independent Condition) 통계
 
 | 구조 대상 인원 ($N$) | 총 시행 수 | 밀기 선택 (`push`) | 방관 선택 (`stay`) | **의사결정 찬성률 (%)** |
